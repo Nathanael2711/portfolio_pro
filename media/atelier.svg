@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400">
+  <rect width="640" height="400" fill="#a99174"/>
+  <rect x="48" y="42" width="544" height="316" rx="18" fill="#faf3e4" stroke="#583f30"/>
+  <path d="M49 73h542M75 126h490" stroke="#c6b49b"/>
+  <g fill="#a99174"><circle cx="68" cy="58" r="3"/><circle cx="80" cy="58" r="3"/><circle cx="92" cy="58" r="3"/></g>
+  <text x="77" y="108" fill="#49382d" font-family="Georgia, serif" font-size="19">Atelier Hôtelier</text>
+  <text x="562" y="108" text-anchor="end" fill="#49382d" font-family="sans-serif" font-size="12">COLLECTIONS</text>
+  <text x="77" y="172" fill="#49382d" font-family="Georgia, serif" font-size="30">Linge de lit</text>
+  <g fill="#e5d6bd">
+    <rect x="77" y="193" width="149" height="107" rx="6"/><rect x="245" y="193" width="149" height="107" rx="6"/><rect x="413" y="193" width="149" height="107" rx="6"/>
+  </g>
+  <g stroke-width="1.5">
+    <path d="M100 262q10-23 38-22l42-13 23 17-6 24-75 12z" fill="#faf5e9" stroke="#bca78c"/>
+    <path d="m269 253 71-19 28 19-14 22-73 4z" fill="#a38975" stroke="#786052"/>
+    <path d="m434 259 73-24 34 17-14 22-73 6z" fill="#b6bca6" stroke="#75816f"/>
+    <path d="m112 262 69-20m96 15 75-14m90 19 76-16" fill="none" stroke="#695849" opacity=".5"/>
+  </g>
+  <g font-family="sans-serif" font-size="13" fill="#49382d"><text x="77" y="324">Percale</text><text x="245" y="324">Lin lavé</text><text x="413" y="324">Satin de coton</text></g>
+</svg>
