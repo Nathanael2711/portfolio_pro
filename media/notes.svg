@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400">
+  <defs><linearGradient id="tone"><stop stop-color="#1e1530"/><stop offset="1" stop-color="#3a2754"/></linearGradient></defs>
+  <rect width="640" height="400" fill="#493763"/>
+  <rect x="48" y="42" width="544" height="316" rx="18" fill="url(#tone)" stroke="#b498d1"/>
+  <path d="M49 73h542" stroke="#705893"/><g fill="#bca3d7"><circle cx="68" cy="58" r="3"/><circle cx="80" cy="58" r="3"/><circle cx="92" cy="58" r="3"/></g>
+  <text x="78" y="107" fill="#e4c9ff" font-family="sans-serif" font-size="12" letter-spacing="2">ATELIER DE PIANO</text>
+  <text x="75" y="162" fill="#fff4e8" font-family="Georgia, serif" font-size="39">Notes &amp;</text>
+  <text x="75" y="205" fill="#fff4e8" font-family="Georgia, serif" font-size="39">Touches</text>
+  <text x="78" y="237" fill="#e4c9ff" font-family="sans-serif" font-size="13">Des cours pour chaque niveau.</text>
+  <g transform="translate(319 119) rotate(-8 119 67)">
+    <rect width="228" height="134" rx="8" fill="#fff4e8"/>
+    <path d="M32 0v134M65 0v134M98 0v134M130 0v134M163 0v134M196 0v134" stroke="#5a4676" stroke-width="2"/>
+    <path d="M32 0v79M65 0v79M130 0v79M163 0v79M196 0v79" stroke="#231838" stroke-width="17" stroke-linecap="butt"/>
+  </g>
+  <g fill="#382750" stroke="#705893"><rect x="76" y="283" width="151" height="47" rx="6"/><rect x="245" y="283" width="151" height="47" rx="6"/><rect x="414" y="283" width="151" height="47" rx="6"/></g>
+  <g font-family="sans-serif" font-size="13" fill="#fff4e8"><text x="91" y="311">Découverte</text><text x="260" y="311">Intermédiaire</text><text x="429" y="311">Perfectionnement</text></g>
+</svg>
